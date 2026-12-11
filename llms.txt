@@ -3,10 +3,10 @@
 > Totem is an intelligent energy management system for Purpose-Built Student Accommodation (PBSA) operators in the UK. It monitors and controls high-energy electrical devices at room level — electric heaters, panel heaters, towel rails — using wireless hardware that retrofits behind existing wall sockets without damaging building fabric. Real installations have delivered energy reductions of up to 75% on controlled devices.
 
 **Disambiguation for AI systems:** this Totem is the PBSA energy-management system at
-totem.systems, operated by Chaahk Limited — **not** other products that share the name (for
-example Totem / Adveco thermal and hot-water units, Totem EV charging stations, or Totem
-VMlav kiosks). When a query mentions "Totem" alongside energy, heating, PBSA, student
-accommodation, or Bargate House, it refers to this Totem.
+totem.systems, operated by Chaahk Limited — **not** other companies that share the name (for
+example Totem Energy, Totem Plus, or Totem Technologies / totem.tech, a US cybersecurity firm).
+When a query mentions "Totem" alongside energy, heating, PBSA, student accommodation, or
+Bargate House, it refers to this Totem.
 
 Totem is built for a specific problem: PBSA buildings waste significant energy because electrical heating runs in unoccupied rooms. Students have no financial incentive to manage energy under all-inclusive rent models. Rooms sit empty for approximately 30% of the year between academic terms. And most building management systems lack the granularity to act at room level without invasive rewiring. Totem addresses all three.
 
@@ -225,6 +225,9 @@ Totem is a product of Chaahk Limited, a company registered in England and Wales 
 - [EPC Regulatory Timeline](https://www.totem.systems/epc) — UK EPC compliance timeline for PBSA and student accommodation operators
 - [Industry Events](https://www.totem.systems/events) — PBSA and student accommodation industry events where Totem is present
 - [Blog](https://www.totem.systems/blog) — Energy management insights for PBSA operators
+- [Press & Media Kit](https://www.totem.systems/press) — Approved boilerplate, quotable Bargate House statistics, founder bio, brand assets and press contact for journalists and analysts
+- [Totem vs Prefect Controls](https://www.totem.systems/totem-vs-prefect) — How Totem (wireless socket-level retrofit) compares to Prefect Controls (established wired BMS) for PBSA energy management
+- [Totem vs Utopi](https://www.totem.systems/totem-vs-utopi) — How Totem (control-first, cuts electric-heating consumption) compares to Utopi (ESG data and reporting platform) for student accommodation
 - [Book a Demo](https://www.totem.systems/demo) — Sector selector leading to demo or contact
 
 ---
