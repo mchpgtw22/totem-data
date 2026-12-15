@@ -3,9 +3,9 @@
   "location": "Southampton",
   "rooms": 122,
   "reduction_percent": 73.5,
-  "total_energy_saved_kwh": 195534,
-  "total_carbon_saved_kg": 37738,
-  "car_miles_equivalent": 144110,
-  "trees_equivalent": 1797,
-  "last_updated": "2026-12-13"
+  "total_energy_saved_kwh": 195437,
+  "total_carbon_saved_kg": 37719,
+  "car_miles_equivalent": 144038,
+  "trees_equivalent": 1796,
+  "last_updated": "2026-12-15"
 }
