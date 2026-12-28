@@ -2,10 +2,10 @@
   "site": "Bargate House",
   "location": "Southampton",
   "rooms": 122,
-  "reduction_percent": 73.7,
-  "total_energy_saved_kwh": 200858,
-  "total_carbon_saved_kg": 38766,
-  "car_miles_equivalent": 148034,
-  "trees_equivalent": 1846,
-  "last_updated": "2026-12-27"
+  "reduction_percent": 73.8,
+  "total_energy_saved_kwh": 206329,
+  "total_carbon_saved_kg": 39822,
+  "car_miles_equivalent": 152066,
+  "trees_equivalent": 1896,
+  "last_updated": "2026-12-28"
 }
